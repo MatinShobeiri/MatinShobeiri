@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Matin 👋
 
-<!--
-**MatinShobeiri/MatinShobeiri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc Biomedical Engineering  
+Medical Imaging & AI  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 About Me
+
+I work at the intersection of:
+- MRI physics
+- 3D GAN models
+- Medical image processing
+- Machine learning (PyTorch)
+- Quantitative imaging
+
+---
+
+## 🧠 Technical Skills
+
+**Machine Learning:**  
+PyTorch, GANs, 3D CNN, U-Net  
+
+**Medical Imaging:**  
+DICOM, NIfTI, FSL, SPM, ANTs  
+
+**Programming:**  
+Python, MATLAB, Linux  
+
+---
+
+Currently working in medical imaging AI.
