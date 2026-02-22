@@ -1,4 +1,4 @@
-# Hi, I'm Matin 👋
+# Hi, I'm Matin
 
 MSc Biomedical Engineering  
 Medical Imaging & AI  
